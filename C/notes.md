@@ -120,3 +120,14 @@ float calculateArea(float r) {
 - A combination of variables, constants and operators that produces a result.
 
 ---
+
+## Type Conversions
+- It means converting a value from one data type to another data type.
+- There are two types of Type Conversions:
+	1. Implicit: The conversions performed automatically by the compiler.
+				 Smaller data type is converted to Larger data type.
+
+	2. Explicit: Manual Conversion of one data type to other using cast operator.
+			Syntax : `(data_type)expression` 
+
+---
