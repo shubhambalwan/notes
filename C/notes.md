@@ -271,4 +271,56 @@ switch (expression) {
 - It means executing a function by calling its name.
 - Syntax : `function_name(arguments);`
 
+#### Argument Passing
+- It is also known as Call by Value.
+- Function recieves a copy on original value.
+- Syntax :
+```
+#include <stdio.h>
+
+void change(int x) {
+    x = 100;
+}
+
+int main() {
+    int a = 10;
+
+    change(a);
+
+    printf("%d", a);
+
+    return 0;
+}
+```
+
+#### Recursion
+- It is a process in which a function calls itself to solve a problem.
+- It must have a base condition to stop recursion.
+- Syntax :
+```
+#include <stdio.h>
+
+int factorial(int n) {
+    if (n == 1)
+        return 1;
+
+    return n * factorial(n - 1);
+}
+
+int main() {
+    printf("%d", factorial(5));
+    return 0;
+}
+```
+
+#### Inline Functions
+- It is declared using Inline keyword.
+- It suggests that the compiler may replace a function call with the function's code to reduce function-call overhead.
+- Syntax : `inline return_type function_name(parameters) {//Statements}`
+
+#### Macro Function
+- It is defined using `#define` preprocessor directive.
+- They perform textual substitution before compilation.
+- Syntax : `#define MACRO_NAME(parameters) expression`
+
 ---
