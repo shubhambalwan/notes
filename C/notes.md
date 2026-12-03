@@ -171,6 +171,46 @@ float calculateArea(float r) {
 	statement3;
 }
 ```
+
 - Scope of Variables in Blocks: Variables declared inside a block are generally accessible only within that block.
+
+---
+
+## Conditional Statements
+- these are used to make decision in a program based on conditions.
+1. if Statement: executes a block of code only when the condition is true.
+	Syntax : `if(condition){//statement}`
+
+2. if-else Statement: used when there are two possible outcomes.
+	Syntax : `if(condition){//block1} else{//block2}`
+
+3. else-if Ladder: Conditions are checked from top to bottom. The first true block executes, and the remaining conditions are skipped.
+	Syntax:
+```
+if (condition1) {
+  // Statements
+ } else if (condition2) {
+  // Statements
+ } else if (condition3) {
+  // Statements
+ } else {
+  // Default statements
+}
+```
+
+4. switch Statement: Used to select one block of code from multiple options based on the value of an expression.
+	Syntax:
+```
+switch (expression) {
+  case value1:
+    // Statements
+    break;
+  case value2:
+    // Statements
+    break;
+  default:
+    // Default statements
+}
+```
 
 ---
