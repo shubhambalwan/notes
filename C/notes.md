@@ -77,15 +77,46 @@ float calculateArea(float r) {
 ## Constants
 - It is a value that cannot be changed during program execution.
 - Two common ways to define constants:
-	1. Using `const` : It makes a variable read-only.
+	1. Using `const`: It makes a variable read-only.
 					 It must be initalized when declared.
 			Syntax : `const data_type variable_name = value;`
 
-	2. Using `define` : It is preprocessor directive used to define synbolic constants.
+	2. Using `define`: It is preprocessor directive used to define synbolic constants.
 					  The preprocessor replaces the name with its value before compilation.
 				      It has no data type.
 			Syntax : `#define const_name value`
 
 ---
 
-	
+## Operators and Expressions
+#### Operator
+- A symbol that performs an operation on one or more values.
+- Arithmatic Operators: Used to perform mathematical operations.
+	=> + , - , * , / , %
+
+- Relational Operators: Used to compare two values. The result is either `1` or `0`.
+	=> == , != , > , < , >=, <=
+
+- Logical Operators: Used to combine or reverse conditions.
+	=> && (Logical AND) , || (Logical OR) , ! (NOT)
+
+- Bitwise Operators: Used to perform operations directly on individual bits of integers.
+	=> & (Bitwise AND) , | (Bitwise OR) , ^ (Bitwise XOR) , ~ (Bitwise NOT)
+	=> >> (Left Shift), << (Right Shift)
+
+- Assignment Operators: Used toassign values to variables.
+	=> = , += , -= , *= , /= , %=
+
+- Conditional (Ternary Operator): Used as a short alternative to `if-else`.
+	Syntax : `condition ? expression1 : expression2;` 
+
+- Increment and Decrement Operator: Used to inc or decr a valiable's value by 1.
+	=> Pre-increment (`++a`) : first increases value then uses it.
+	=> Post-increment (`a++`) : first uses value then increases it.
+	=> Pre-decrement (`--a`) : first decreases the value then uses it.
+	=> Post-decrement (`a--`) : first uses the value then decreases it.
+
+#### Expression
+- A combination of variables, constants and operators that produces a result.
+
+---
