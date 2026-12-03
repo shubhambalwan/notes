@@ -220,16 +220,23 @@ switch (expression) {
 - Loops are used to execute a block of code repeatedly as long as a given condition is true.
 
 1. while Loop: It checks the condition before executing the block of code.
-	Syntax: `while(condition){//statements}`
+	Syntax : `while(condition){//statements}`
 
 2. do-while Loop: It executes the block first and checks the condition afterward.
-	Syntax: `do{statements} while(condition);`
+	Syntax : `do{statements} while(condition);`
 
 3. for Loop: It is generally used when the number of repetitions is known.
 			 It contains three parts: initialization ; condition ; update
-	Syntax: `for(initialization; condition; update){statements}`
+	Syntax : `for(initialization; condition; update){statements}`
 
 4. Infinite Loop: It is a loop that continues executing indefinitely because its condition never becomes false.
 
----
+- Early Exit: These are statements to control loop execution.
 
+1. Break: Immidiately terminates the loop.
+	Syntax : `for(initialization; condition; update){if(condition){break;} statements;}`
+
+2. Continue: It skips the remaining statements in the current iteration and moves to the next iteration.
+	Syntax : `for(initialization; condition; update){if(condition){continue;} statements;}`
+
+---
