@@ -240,3 +240,21 @@ switch (expression) {
 	Syntax : `for(initialization; condition; update){if(condition){continue;} statements;}`
 
 ---
+
+## Jump Statments
+- These are used to change the normal flow of program execution.
+
+1. goto Statement: It transfers program control directly to a labelled statement within the same function.
+	Syntax : 
+```
+	goto label; 
+	// other statements
+	label: 
+		//statements
+```
+
+2. return Statement: It terminates the execution of the current function and optionally sends a value back to the calling function.
+	Syntax : `return value;`
+
+---
+
