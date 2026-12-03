@@ -480,3 +480,33 @@ void count() {
 					Used with `_Thread_local`.
 
 ---
+
+## Header files and Modular Program Design
+#### Header Files
+- A header file contains declarations of functions, macros, constants, and data types that can be shared between multiple C programs.
+- Syntax :
+	-> myheader.h => `void hello();`
+	-> myheader.c => `#include <stdio.h> void greet() { printf("Hello!");}` 
+	-> main.c => `#include <stdio.h> #include "myheader.h" int main(){greet(); return 0;}` => `gcc main.c myheader.c -o main`
+
+- Header Guards: It prevent the same header file from being included multiple times.
+```
+#ifndef MYHEADER_H
+#define MYHEADER_H
+
+void greet();
+
+#endif
+```
+
+#### Modular Program Design
+- It is the process of dividing a large program into smaller, independent parts called modules.
+- Advantages
+	1. Code Reusability: Modules can be reused in other programs.
+	2. Easy Maintenance: Changes can be made to individual modules.
+	3. Easy Testing: Each module can be tested separately.
+	4. Readability: Code becomes easier to understand.
+	5. Teamwork: Different programmers can work on different modules.
+
+---
+
