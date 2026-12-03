@@ -128,6 +128,34 @@ float calculateArea(float r) {
 				 Smaller data type is converted to Larger data type.
 
 	2. Explicit: Manual Conversion of one data type to other using cast operator.
-			Syntax : `(data_type)expression` 
+	   Syntax : `(data_type)expression` 
+
+---
+
+## INPUT/OUTPUT
+1. printf() - Output Function : Syntax : `printf("string", variable)`
+2. scanf() - Input Function : Syntax : `scanf("format_specifier", &variable)`
+3. escape sequence - these are special characters used inside strings.
+
+- Format Specifiers: These tell printf and scanf what type of data is being handled.
+	1. %d - int
+	2. %c - char
+	3. %f - float
+	4. %lf - double (used in scanf)
+	5. %u - unsigned int
+	6. %ld - long int
+	7. %lld - long long int
+	8. %x - dexadecimal
+	9. %o - octal
+	10. %s - string
+	11. %p - pointer address
+
+- Escape Sequenecs:
+	1. \n - new line
+	2. \t - horizontal tabs
+	3. \b - backspace 
+	4. \\ - backslash 
+	5. \" - double quote
+	6. \0 - null character
 
 ---
