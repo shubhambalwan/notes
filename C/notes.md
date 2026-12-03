@@ -416,3 +416,67 @@ int main() {
 ```
 
 ---
+
+## Scope and Lifetime
+#### Scope of a Variable
+1. Local Scope (Block Scope): A variable declared inside a block can only be accessed within that block.
+	Syntax :
+```
+int main() {
+    int x = 10;
+
+    printf("%d", x);
+
+    return 0;
+}
+```
+
+2. Global Scope (File Scope): A variable declared outside all functions has file scope and can be accessed from its declaration to the end of the file, subject to linkage rules.
+	Syntax :
+```
+#include <stdio.h>
+
+int x = 100;  // Global variable
+
+int main() {
+    printf("%d", x);
+    return 0;
+}
+```
+
+3. Function Scope: It applies to labels used with goto.
+	Syntax :
+```
+int main() {
+    goto end;
+
+    end:
+    return 0;
+}
+```
+
+4. Function Prototype Scope: It has scope only until the end of that function prototype.
+	Syntax : `int add(int a, int b);`
+
+#### Lifetime of a Variable
+1. Automatic Lifetime: Variables are created when their block is entered.
+					   They cease to exist when the block exits.
+					   Applies to ordinary local variables.
+
+2. Static Lifetime: Variable exists throughout the entire program execution.
+					Retains its value between function calls.
+					Applies to global and static variables.
+	Syntax :
+```
+void count() {
+    static int x = 0;
+    x++;
+    printf("%d\n", x);
+}
+```
+
+3. Thread Lifetime: Variable exists for the lifetime of its thread.
+					Each thread has its own separate copy.
+					Used with `_Thread_local`.
+
+---
