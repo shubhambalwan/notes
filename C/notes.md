@@ -159,3 +159,18 @@ float calculateArea(float r) {
 	6. \0 - null character
 
 ---
+
+## Compound Statements
+- They are also called block.
+- It is a group of statements enclosed within curly braces `{}`, treated as a single statement.
+- Syntax:
+```
+{
+	statement1;
+	statement2;
+	statement3;
+}
+```
+- Scope of Variables in Blocks: Variables declared inside a block are generally accessible only within that block.
+
+---
