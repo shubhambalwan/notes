@@ -49,10 +49,43 @@ float calculateArea(float r) {
 
 - Fixed Width Integers:
 	1. int`x`_t -> here `x` is the desired size of integer.
-			example: int8_t is 8 bits in size.
+			example: `int8_t` is 8 bits in size.
+
 	2. uint`x`_t -> here `x` is the desired sized of unsigned integer.
-			example: uint32_t is 32 bits in size.
+			example: `uint32_t` is 32 bits in size.
 
 - **Data Type** : Determines the type of data a variable can store, its size, range and operations.
 
 ---
+
+## Declarations and Initializations
+- Declaration: It means creating a variable by specifying its data type and name.
+			Syntax : `data_type variable_name;`
+
+- Initialization: It means assigning an initial value to a variable.
+			Syntax : `data_type variable_name = value;`
+
+- Assignment after Declaration : assigning value after declaring the variable.
+			Syntax : `data_type variable_name; variable_name = value;`
+
+- Multiple Declaration and Initalization: 
+			Syntax : `data_type var1, var2, var3;` 
+			Syntax : `data_type var1=value, var2=value;`
+
+---
+
+## Constants
+- It is a value that cannot be changed during program execution.
+- Two common ways to define constants:
+	1. Using `const` : It makes a variable read-only.
+					 It must be initalized when declared.
+			Syntax : `const data_type variable_name = value;`
+
+	2. Using `define` : It is preprocessor directive used to define synbolic constants.
+					  The preprocessor replaces the name with its value before compilation.
+				      It has no data type.
+			Syntax : `#define const_name value`
+
+---
+
+	
