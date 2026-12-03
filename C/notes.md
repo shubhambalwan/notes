@@ -36,3 +36,23 @@ float calculateArea(float r) {
 }
 ```
 ---
+
+## Basic Data Types
+- Basic:
+	1. int -> for Whole Numbers : 1 byte
+	2. char -> Single Characters : 4 bytes
+	3. float -> Decimal Numbers (single precision) : 4 byte
+	4. double -> Decimal Numbers (higher precision) : 8 bytes
+	5. boolean -> True or False Values : 1 byte
+
+=> we can use `sizeof()` to check the actual size of the variable or data type.
+
+- Fixed Width Integers:
+	1. int`x`_t -> here `x` is the desired size of integer.
+			example: int8_t is 8 bits in size.
+	2. uint`x`_t -> here `x` is the desired sized of unsigned integer.
+			example: uint32_t is 32 bits in size.
+
+- **Data Type** : Determines the type of data a variable can store, its size, range and operations.
+
+---
