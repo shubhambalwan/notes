@@ -258,3 +258,17 @@ switch (expression) {
 
 ---
 
+## Function 
+#### Declaration
+- It tells the compiler about a function's name, return type and parameters before the function is used.
+- Syntax : `return_type function_name(parameter_types);`
+
+#### Definition
+- It contains the actual code that performs the task.
+- Syntax : `function_name(parameter_types){//statements}`
+
+#### Invocation
+- It means executing a function by calling its name.
+- Syntax : `function_name(arguments);`
+
+---
