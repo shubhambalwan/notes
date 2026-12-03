@@ -178,6 +178,7 @@ float calculateArea(float r) {
 
 ## Conditional Statements
 - these are used to make decision in a program based on conditions.
+
 1. if Statement: executes a block of code only when the condition is true.
 	Syntax : `if(condition){//statement}`
 
@@ -214,3 +215,21 @@ switch (expression) {
 ```
 
 ---
+
+## Loops
+- Loops are used to execute a block of code repeatedly as long as a given condition is true.
+
+1. while Loop: It checks the condition before executing the block of code.
+	Syntax: `while(condition){//statements}`
+
+2. do-while Loop: It executes the block first and checks the condition afterward.
+	Syntax: `do{statements} while(condition);`
+
+3. for Loop: It is generally used when the number of repetitions is known.
+			 It contains three parts: initialization ; condition ; update
+	Syntax: `for(initialization; condition; update){statements}`
+
+4. Infinite Loop: It is a loop that continues executing indefinitely because its condition never becomes false.
+
+---
+
