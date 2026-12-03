@@ -324,3 +324,95 @@ int main() {
 - Syntax : `#define MACRO_NAME(parameters) expression`
 
 ---
+
+## Storage Classes
+- They define the scope, lifetime, visibility and storage duration of variables and functions.
+
+1. auto: Default storage class for local variables.
+		 Variables exist only while their block is executing.
+		 Has block scope.
+		 If not initialized, its value is indeterminate.
+	Syntax :
+```
+int main() {
+    auto int x = 10;
+    printf("%d", x);
+    return 0;
+}
+```
+
+2. static: Retains its value throughout the entire program execution.
+		   Initialized only once.
+		   If not explicitly initialized, defaults to 0.
+		   A local static variable retains its value between function calls.
+	Syntax:
+```
+#include <stdio.h>
+
+void count() {
+    static int x = 0;
+    x++;
+    printf("%d\n", x);
+}
+
+int main() {
+    count();
+    count();
+    count();
+
+    return 0;
+}
+```
+
+3. extern: Used to declare a global variable or function defined elsewhere.
+		   Allows sharing variables between different parts of a program.
+		   Does not create a new variable when referring to an existing external variable.
+	Syntax:
+```
+#include <stdio.h>
+
+int x = 100;  // Global variable
+
+int main() {
+    extern int x;
+    printf("%d", x);
+
+    return 0;
+}
+```
+
+4. register: Suggests that a variable should be stored in a CPU register for faster access.
+			 Mainly used for frequently accessed local variables.
+			 The compiler may ignore this suggestion.
+			 You cannot use the address-of operator (&) on a variable declared with register.
+	Syntax:
+```
+int main() {
+    register int i;
+
+    for (i = 0; i < 5; i++) {
+        printf("%d\n", i);
+    }
+
+    return 0;
+}
+```
+
+5. thread_local: Used to create a separate copy of a variable for each thread.
+				 Each thread gets its own independent variable.
+				 The variable exists for the lifetime of that thread.
+				 Introduced in C11 as `_thread_local`.
+				 thread_local is also available through <threads.h> as a macro in C11 implementations that support it.
+	Syntax:
+```
+#include <stdio.h>
+
+_Thread_local int x = 10;
+
+int main() {
+    printf("%d", x);
+    return 0;
+}
+```
+
+---
