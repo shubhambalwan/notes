@@ -17,9 +17,9 @@
 #include<stdio.h>
 
 // Definition Section
-define PI 3.14
+#define PI 3.14
 
-// Global Devlaration Section
+// Global Declaration Section
 float area;
 float calculateArea(float r);
 
@@ -35,5 +35,4 @@ float calculateArea(float r) {
 	return PI * r * r;
 }
 ```
-
 ---
