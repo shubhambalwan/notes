@@ -540,3 +540,30 @@ void greet();
 	2. Average Case -> O(n^2)
 	3. Worst Case -> O(n^2)
 - Space Complexity: O(1)
+- Example :
+```
+#include<stdio.h>
+
+int main() {
+	int a[] = {5, 4, 2, 9, 1};
+	int n = 5, temp;
+	
+	for(int i = 0; i < n - 1; i++) {
+		for(int j = 0; i < n - i -1; j++){
+			if(a[j] > a[j + 1]) {
+				temp = a[j];
+				a[j] = a[j + 1];
+				a[j+1] = temp;
+			}
+		}
+	}
+	
+	printf("Sorted Array: ");
+	
+	for(int i = 0; i < n - 1; i++){
+		printf("%d", a[i]);
+	}
+
+	return 0;
+}
+```
