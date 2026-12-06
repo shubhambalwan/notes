@@ -104,7 +104,7 @@ float calculateArea(float r) {
 	=> & (Bitwise AND) , | (Bitwise OR) , ^ (Bitwise XOR) , ~ (Bitwise NOT)
 	=> >> (Left Shift), << (Right Shift)
 
-- Assignment Operators: Used toassign values to variables.
+- Assignment Operators: Used to assign values to variables.
 	=> = , += , -= , *= , /= , %=
 
 - Conditional (Ternary Operator): Used as a short alternative to `if-else`.
@@ -510,3 +510,18 @@ void greet();
 
 ---
 
+## One and Two Dimensional Arrays
+#### One Dimensional Array(1D)
+- It is a collection of elements of the same data type stored in a consecutive memory locations andaccessed using single index.
+- Syntax : `data_type array_name[size] = {element_1, element_2};`
+- Syntax (accessing elements) : `array[element_position]` :: elements in array start from position 0.
+- Array elements are stored in consecutive memory locations.
+
+#### Two Dimensional Array(2D)
+- It is an array arranged in rows and columns.
+- Syntax : `data_type array_name[rows][columns] = {e1, e2},{e3, e4};`
+- Syntax (accessing elements) : `array[element_position][element_position]`
+- Elements are stored in row-major order, meaning all elements of the first row are stored first, followed by the second row.
+- Address of an element is `Base + ((i*column) + j) * sizeof(type)`
+
+---
