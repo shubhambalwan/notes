@@ -525,3 +525,18 @@ void greet();
 - Address of an element is `Base + ((i*column) + j) * sizeof(type)`
 
 ---
+
+## Sorting Algorithms
+#### Bubble Sort
+- It is a simple sorying algorith that arranges elements in ascending or decending order by repeatedly comapring adjecent elemens and swapping them if they are in wrong order.
+- Working : 
+	1. Compare two adjacent elements.
+	2. If the first element is greater than the second, swap them.
+	3. Move to the next pair.
+	4. Repeat until the array is sorted.
+	5. Afetr each pass, the largestunsorted element moves to the end.
+- Time Complexity: 
+	1. Best Case -> O(n)
+	2. Average Case -> O(n^2)
+	3. Worst Case -> O(n^2)
+- Space Complexity: O(1)
