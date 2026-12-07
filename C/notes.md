@@ -603,6 +603,55 @@ int main() {
 		a[min] = temp;
 	}
 
+	printf("Sorted Array: ");
+	for(int i = 0; i < n; i++) {
+		printf("%d", a[i]);
+	}
+
+	return 0;
+}
+```
+
+
+#### Insertion Sort
+- It is a sorting algorith that buildsd a sorted array one element at a time by inserting each element into correct position.
+- Working:
+	1. Assume the first element is aleadysorted.
+	2. Pick the next element (called the key).
+	3. Compare the key with the elements before it.
+	4. Shift larger elements one position to the right.
+	5. Insert the key into its correct position.
+	6. Repeat until the array is sorted.
+- Time Complexity:
+	1. Best Case -> O(n)
+	2. Average Case -> O(n^2)
+	3. Worst Case -> O(n^2)
+- Space Complexity: O(1)
+- Example:
+```
+#include <stdio.h>
+
+int main() {
+	int a[] = {7, 3, 5, 1, 8, 2, 4};
+	int n = 7, key, j;
+
+	for(int i = 1; i < n; i++) {
+		key = a[i];
+		j = i - 1;
+
+		while(j >= 0 && a[j] > key) {
+			a[j + 1] = a[j];
+			j--;
+		}
+
+		a[j + 1] = key;
+	}
+
+	printf("Sorted Array: ");
+	for(int i = 0; i < n; i++) {
+		printf("%d", a[i]);
+	}
+
 	return 0;
 }
 ```
