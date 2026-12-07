@@ -655,3 +655,40 @@ int main() {
 	return 0;
 }
 ```
+
+---
+
+## Searching Techniques
+#### Linear Search
+- It is a searching technique that checks each element of an array one by one until the required element is found or the array ends.
+- Working:
+	1. Start fron the first element.
+	2. Compare each elemen with the seach key.
+	3. If it matches, return its positions.
+	4. If no element matches, return `-1` (not found).
+- It works on both sorted and unsorted array.
+- Time Complexity:
+	1. Best Case -> O(1)
+	2. Average Case -> O(n)
+	3. Worst Case -> O(n)
+- Space Complexity: O(1)
+- Example:
+```
+#include <stdio.h>
+
+int main() {
+	int a[] = {10, 20, 30, 40, 50};
+	int n = 5, key = 30, found = -1;
+
+	for(int i = 0; i < n; i++){
+		if(a[i] == key) {
+			found = i;
+			break;
+		}
+	}
+
+	(found != -1) ? printf("Found at %d", found) : prinf("Not found");
+
+	return 0;
+}
+```
