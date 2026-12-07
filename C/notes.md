@@ -567,3 +567,42 @@ int main() {
 	return 0;
 }
 ```
+
+
+#### Selection Sort
+- It is a sorting algorithm that repeatedly finds the smallest element from the unsorted part of an array and places it at the beginning.
+- Working:
+	1. Find the smallest element in the unsorted portion.
+	2. Swap it with the first element of the unsorted portion.
+	3. Move the boundary of the sorted portion one position forward.
+	4. Repeat until the entire array is sorted.
+- Time Complexity:
+	1. Best Case -> O(n^2)
+	2. Average Case -> O(n^2)
+	3. Worst Case -> O(n^2)
+- Space Complexity: O(1)
+- Example:
+```
+#include<stdio.h>
+
+int main() {
+	int a[] = {6,4,3,5,1,7};
+	int n = 6, min, temp;
+
+	for(int i = 0; i < n - 1; i++) {
+		min = 1;
+
+		for(int j = i + 1; j < n; j++) {
+			if(a[j] < a[min]) {
+				min = j;	
+			}
+		}
+		
+		temp = a[i];
+		a[i] = a[min];
+		a[min] = temp;
+	}
+
+	return 0;
+}
+```
