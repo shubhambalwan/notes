@@ -512,7 +512,7 @@ void greet();
 
 ## One and Two Dimensional Arrays
 #### One Dimensional Array(1D)
-- It is a collection of elements of the same data type stored in a consecutive memory locations andaccessed using single index.
+- It is a collection of elements of the same data type stored in a consecutive memory locations and accessed using single index.
 - Syntax : `data_type array_name[size] = {element_1, element_2};`
 - Syntax (accessing elements) : `array[element_position]` :: elements in array start from position 0.
 - Array elements are stored in consecutive memory locations.
@@ -692,3 +692,19 @@ int main() {
 	return 0;
 }
 ```
+#### Binary Search
+- It is a searching algorithm used to find element in a sorted array by repeatedly dividing the sorted array into two halves until the required element is found or the search space becomes empty.
+- Working:
+	1. Set `low = 0` and `high = 1`.
+	2. Find the middle index using `(mid = low + high) / 2`.
+	3. Compare the middle element with the search key.
+	4. If it matches, return its position.
+	5. If the key is greater, search the right half `low = mid + 1`.
+	6. If key is smaller, search the left half `high = mid - 1`.
+	7. If no element matches, return `-1` (not found).
+- It only works on sorted array.
+- Time Complexity: 
+	1. Best Case -> O(1)
+	2. Average Case -> O(log n)
+	3. Worst Case -> O(log n)
+- Space Complexity: O(1) 
