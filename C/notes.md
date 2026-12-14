@@ -784,3 +784,21 @@ int main() {
 
 ---
 
+## Arrays of Strings
+- It is a collection of multiple strings stored in a two dimensional character array.
+- Each row represents one string and each column stores a character.
+- Syntax: `char str[rows][colums]`
+- Example:
+```
+#include<stdio.h>
+
+int main() {
+	char names[3][20] = {"Shubham", "Piko", "Puchku"};
+	for(int i = 0, i < 3, i++){
+		printf("%s", names[i]);
+	}
+	return 0;
+}
+```
+
+---
