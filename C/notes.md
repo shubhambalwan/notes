@@ -695,7 +695,7 @@ int main() {
 #### Binary Search
 - It is a searching algorithm used to find element in a sorted array by repeatedly dividing the sorted array into two halves until the required element is found or the search space becomes empty.
 - Working:
-	1. Set `low = 0` and `high = 1`.
+	1. Set `low = 0` and `high = n - 1`.
 	2. Find the middle index using `(mid = low + high) / 2`.
 	3. Compare the middle element with the search key.
 	4. If it matches, return its position.
@@ -708,3 +708,64 @@ int main() {
 	2. Average Case -> O(log n)
 	3. Worst Case -> O(log n)
 - Space Complexity: O(1) 
+- Example:
+```
+#include <stdio.h>
+
+int main()
+{
+    int arr[] = {10, 20, 30, 40, 50, 60, 70};
+    int n = 7, key = 50;
+    int low = 0, high = n - 1, mid;
+
+    while (low <= high)
+    {
+        mid = (low + high) / 2;
+
+        if (arr[mid] == key)
+        {
+            printf("Element found at index %d", mid);
+            return 0;
+        }
+        else if (arr[mid] < key)
+        {
+            low = mid + 1;
+        }
+        else
+        {
+            high = mid - 1;
+        }
+    }
+
+    printf("Element not found");
+
+    return 0;
+}
+```
+
+---
+
+## Strings INPUT/OUTPUT
+- These are functions are used to read and display strings.
+- Functions: 
+	1. gets() -> reads a string until new line is encountered.
+	2. puts() -> displays a string followed by a new line.
+	3. fgets() -> reads a string with max size including spaces.
+	4. fputs() -> writs a string to specified output stream without automatically adding a new line.
+- Example:
+```
+#include <stdio.h>
+
+int main() {
+	char str[50];
+	printf("Enter a string: ");
+	fgets(str, sizeof(str), stdin);
+
+	printf("Output: ");
+	puts(str);
+
+	return 0;
+}
+```
+---
+
