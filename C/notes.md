@@ -748,10 +748,10 @@ int main()
 ## Strings INPUT/OUTPUT
 - These are functions are used to read and display strings.
 - Functions: 
-	1. gets() -> reads a string until new line is encountered.
-	2. puts() -> displays a string followed by a new line.
-	3. fgets() -> reads a string with max size including spaces.
-	4. fputs() -> writs a string to specified output stream without automatically adding a new line.
+	1. gets(str) -> reads a string until new line is encountered.
+	2. puts(str) -> displays a string followed by a new line.
+	3. fgets(str, sizeof(str), stdin) -> reads a string with max size including spaces.
+	4. fputs(str, stdout) -> writs a string to specified output stream without automatically adding a new line.
 - Example:
 ```
 #include <stdio.h>
@@ -767,5 +767,20 @@ int main() {
 	return 0;
 }
 ```
+#### Standard String Manipulation Functions
+- these are available in `<string.h>`
+- Functions:
+	1. strlen(str) -> return length of string (excluding `\0`).
+	2. strcpy(dest, src) -> copies one string into another.
+	3. strcat(dest, src) -> joins (concatenates) two strings.
+	4. strcmp(str1, str2) -> compare two strings.
+	5. strncpy(dest, src, n) -> copies a specified number of characters.
+	6. strncat(dest, src, n) -> appends a specified number of characters.
+	7. strncmp(str1, str2, n) -> compare a specified number of character.
+	8. strchr(str, ch) -> finds first occurance of a character.
+	9. strrchr(str, ch) -> finds the last occurance of a character.
+	10. strstr(str, sub) -> finds a substring.
+	11. strtok(str, delim) -> splits the string into tokens.
+
 ---
 
