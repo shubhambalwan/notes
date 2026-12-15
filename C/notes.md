@@ -802,3 +802,11 @@ int main() {
 ```
 
 ---
+
+## Command-Line Arguments
+- These are the values passed to a program when it is executed from teh terminal.
+- They allow use to provide input without using scanf or other input functions.
+- Syntax: `int main(int argc, char*argv[])`
+- Parameters: argc -> argument count(numbe fo arguments passed, including program name) ;; argv -> argument vector(array of string containing arguments)
+
+---
