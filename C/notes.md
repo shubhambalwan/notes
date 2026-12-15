@@ -838,3 +838,13 @@ int main() {
 		  `union Data d1;`	=> declaration
 
 ---
+
+## Enumerated Types
+- Consists of a set of named integer constants.
+- It is used to make programs more readable and understandable.
+- Syntax: `enum week{MON, TUE, WED}`
+		  `enum week day;`	=> declaration
+		  `typedef enum week{MON, TUE, WED} day;`
+		  `day 1 = MON;`	=> declaration
+
+---
