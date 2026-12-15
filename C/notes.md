@@ -817,13 +817,24 @@ int main() {
 - Syntax: `struct Student {int roll; char name[]; float marks;}`
 		  `struct Student s1;`	=> declaration
 
-#### Nested Structs : structs declared inside other structs
+#### Nested Structs:
+- structs declared inside other structs
 - used to represent complex data in an organized way.
 
-#### Array of Structures : collection of struct variables of same type
+#### Array of Structures:
+- collection of struct variables of same type
 - used to store records of multiple entities.
 
-#### Pointer to Structures : stores teh address of a structure variable.
+#### Pointer to Structures:
+- stores teh address of a structure variable.
 - the arrow `->` operator is used to access structure members through point.
+
+---
+
+## Unions
+- It is a user defined data type in C that allows different memebers to  share same memory location.
+- It is used to store different types of data in same memory space, but only member's value is meaningful at a time.
+- Syntax: `union Data {int a; char ch; float f}`
+		  `union Data d1;`	=> declaration
 
 ---
