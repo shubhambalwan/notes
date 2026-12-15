@@ -857,3 +857,23 @@ int main() {
 - Syntax: `unsigned int a : 2;`
 
 ---
+
+## Memory Layout and Alignment
+#### Memory Layout
+- It refers to how a C program's data is stored and organized in memory.
+- A program is geneally divided into following segments:
+	1. Text : stores executable instructions :: code.
+	2. Data : stores initialized global and static variables.
+	3. BSS : stores unintialized global and static variables.
+	4. Heap : stores dynamically allocated memory :: malloc and calloc.
+	5. Stack : stores local variable, function parameters and function call information.
+
+#### Memory Alignment
+- It means placing data at memory adresses that are multiples of a specific number.
+- Need: improve CPU memory access efficiency.
+		help avoid inefficient memory access.
+
+#### Padding
+- It refers to unused bytes inserted by the compiler between structure members or at the end of a structure to satisfy alignment requirements.
+
+---
