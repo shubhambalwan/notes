@@ -810,3 +810,20 @@ int main() {
 - Parameters: argc -> argument count(numbe fo arguments passed, including program name) ;; argv -> argument vector(array of string containing arguments)
 
 ---
+
+## Structures
+- It is a user defined data type in C that groups different types of variables under a single name.
+- It is used to store related infomation of different data type.
+- Syntax: `struct Student {int roll; char name[]; float marks;}`
+		  `struct Student s1;`	=> declaration
+
+#### Nested Structs : structs declared inside other structs
+- used to represent complex data in an organized way.
+
+#### Array of Structures : collection of struct variables of same type
+- used to store records of multiple entities.
+
+#### Pointer to Structures : stores teh address of a structure variable.
+- the arrow `->` operator is used to access structure members through point.
+
+---
