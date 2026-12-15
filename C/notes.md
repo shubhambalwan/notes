@@ -848,3 +848,12 @@ int main() {
 		  `day 1 = MON;`	=> declaration
 
 ---
+
+## Bit Fields
+- Special structure members that allow specifying the number of bits used to store a vaiable.
+- Used to save memory and efficiently mamage individual bits.
+- They are declared inside structures or unions.
+- They cannot have their adresses taken sing `&`.
+- Syntax: `unsigned int a : 2;`
+
+---
